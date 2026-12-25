@@ -1,19 +1,19 @@
 {
-  "version": "0.2.40",
-  "publishedAt": "2026-11-24T12:45:00+06:30",
+  "version": "0.2.41",
+  "publishedAt": "2026-12-24",
   "notes": {
-    "my": "- စက်တစ်လုံးတွင် ကုန်ပစ္စည်း လက်ခံလျှင် အခြားစက်များတွင်လည်း ပျမ်းမျှ ကုန်ကျစရိတ် တူညီပါပြီ။\n- ဝယ်ယူမှု အော်ဒါ၏ ပို့ဆောင်မှုကို စက်နှစ်လုံးတွင် ခွဲ၍ လက်ခံခဲ့လျှင် ဒုတိယ ပို့ဆောင်မှုကို တစ်ကြိမ်သာ ထည့်နိုင်ပါပြီ။\n- စက်နှစ်လုံးတွင် ပြီးဆုံးခဲ့သော ထုတ်လုပ်မှု အမိန့်ကို တစ်ကြိမ်သာ တွက်ပါသည်။\n- စက်နှစ်လုံးမှ မတူသော အသုတ်များဖြင့် ပို့ခဲ့သော လွှဲပြောင်းမှုကို ပထမ ပို့မှုဖြင့်သာ တွက်ပါသည်။\n- ဆိုင်၏ စက်အားလုံးကို တစ်ပြိုင်နက် အဆင့်မြှင့်ပါ။",
-    "en": "- Stock received on one device gives the same average cost on every device.\n- A purchase-order delivery split between two devices can be added once as a second delivery.\n- A production order completed on two devices counts once.\n- A transfer sent on two devices with different batches counts its first send.\n- Update all devices of the shop together."
+    "my": "- နမူနာဆိုင်များ: လုပ်ငန်း ထည့်ရန် → နမူနာဆိုင်ဖြင့် စမ်းကြည့်ရန် (သင့်လုပ်ငန်းဘေးတွင် သီးခြားဖွင့်သည်)။\n- ပိုင်ရှင်နှင့် မန်နေဂျာအတွက် တိုက်ရိုက်ရောင်းချခြင်း (ငွေတောင်းခံလွှာ၊ ပစ္စည်းပို့လွှာ)။\n- အလှည့်သည် ငွေအံဆွဲနှင့် သက်ဆိုင်ပြီး X/Z တွင် လူအလိုက် ရောင်းအား ပြသည်။\n- လော့ခ်မျက်နှာပြင်နှင့် ဒီဇိုင်းအသစ် (ဖန်သားပုံစံ၊ အလင်း/အမှောင်)။\n- ဆိုင်၏ စက်အားလုံးကို တစ်ပြိုင်နက် အဆင့်မြှင့်ပါ။",
+    "en": "- Sample shops: Add a business → Try a sample shop (opens next to your business, never over it).\n- Direct sale (invoice and delivery note) for owners and managers.\n- A shift belongs to the cash drawer; X/Z reports show sales by person.\n- Faster lock screen and a new glass look, light and dark.\n- Update all devices of the business together."
   },
   "platforms": {
     "android": {
-      "url": "https://github.com/ApexBOS/apexbos.github.io/releases/download/v0.2.40/ApexBOS-0.2.40-release.apk",
-      "sha256": "83fba229bf586018a8a43fbdd52b044ca92ea5c810c811d6fce0d14050294b06"
+      "url": "https://github.com/ApexBOS/apexbos.github.io/releases/download/v0.2.41/ApexBOS-0.2.41-release.apk",
+      "sha256": "482b712c334191ab6a187aa77b025a65b0d4ddef067451231e932c2aec27534b"
     }
   },
   "signature": {
     "alg": "Ed25519",
     "kid": "apex-upd-2026a",
-    "sig": "5IYk5LUfWNn8Khrw2QJsu_JSBwaSHNbHu_w8zkY43LFRKUnhNuy7ujSaj_93ra2ZvH7Om9ImSvg7Vw7f8QkdDg"
+    "sig": "a2KiUzOy9-YV1qyaS5vjJ99Wvp9cF_kHQUcyr6OL4bDcqh_G9H2xDSM7wMfseMr2UDCwP6tOGy8Glstb9FHJBA"
   }
 }

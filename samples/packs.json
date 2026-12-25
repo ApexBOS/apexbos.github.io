@@ -1,0 +1,168 @@
+{
+  "format": "apexbos-sample-packs",
+  "version": 1,
+  "builtAt": "2026-12-24T07:23:45.194Z",
+  "passphraseNote": "Packs are ordinary ApexBOS backups sealed with a public passphrase; the app imports them without asking.",
+  "packs": [
+    {
+      "id": "general-store",
+      "file": "general-store.apexbak",
+      "name": {
+        "en": "Myanmar general store",
+        "my": "ကုန်စုံဆိုင်"
+      },
+      "description": "Rice, oil, snacks and household goods in kyats; Burmese product names. Staff: Daw Khin (ဒေါ်ခင်) owner PIN 3333, Ko Zaw (ကိုဇော်) manager PIN 2222, Ma Thida (မသီတာ) cashier PIN 1111.",
+      "staff": [
+        {
+          "name": "Daw Khin (ဒေါ်ခင်)",
+          "role": "owner",
+          "pin": "3333"
+        },
+        {
+          "name": "Ko Zaw (ကိုဇော်)",
+          "role": "manager",
+          "pin": "2222"
+        },
+        {
+          "name": "Ma Thida (မသီတာ)",
+          "role": "cashier",
+          "pin": "1111"
+        }
+      ],
+      "shop": "ဒေါ်မြ ကုန်စုံဆိုင် · Daw Mya Grocery",
+      "records": 209,
+      "bytes": 123564,
+      "sha256": "8009912394cbe920824d5f2f674f4882d34fb24b184f721cc95ce52d169c7496",
+      "dataVersion": 6,
+      "appVersion": "0.0.0"
+    },
+    {
+      "id": "clothing",
+      "file": "clothing.apexbak",
+      "name": {
+        "en": "Clothing shop",
+        "my": "အဝတ်အထည်ဆိုင်"
+      },
+      "description": "Shirts, longyi and shoes with sizes and colours; returns and a customer tab. Staff: Daw Khin (ဒေါ်ခင်) owner PIN 3333, Ko Zaw (ကိုဇော်) manager PIN 2222, Ma Thida (မသီတာ) cashier PIN 1111.",
+      "staff": [
+        {
+          "name": "Daw Khin (ဒေါ်ခင်)",
+          "role": "owner",
+          "pin": "3333"
+        },
+        {
+          "name": "Ko Zaw (ကိုဇော်)",
+          "role": "manager",
+          "pin": "2222"
+        },
+        {
+          "name": "Ma Thida (မသီတာ)",
+          "role": "cashier",
+          "pin": "1111"
+        }
+      ],
+      "shop": "ရွှေမြင့်မိုရ် အထည်ဆိုင် · Shwe Myint Mo Fashion",
+      "records": 224,
+      "bytes": 136888,
+      "sha256": "be2eda890eb301813cf29d00785bd494b58439884f949a1d7e5905d04d27d8ba",
+      "dataVersion": 6,
+      "appVersion": "0.0.0"
+    },
+    {
+      "id": "restaurant",
+      "file": "restaurant.apexbak",
+      "name": {
+        "en": "Restaurant",
+        "my": "စားသောက်ဆိုင်"
+      },
+      "description": "Tables, kitchen tickets, modifiers, delivery orders and production. Staff: Daw Khin (ဒေါ်ခင်) owner PIN 3333, Ko Zaw (ကိုဇော်) manager PIN 2222, Ma Thida (မသီတာ) cashier PIN 1111.",
+      "staff": [
+        {
+          "name": "Daw Khin (ဒေါ်ခင်)",
+          "role": "owner",
+          "pin": "3333"
+        },
+        {
+          "name": "Ko Zaw (ကိုဇော်)",
+          "role": "manager",
+          "pin": "2222"
+        },
+        {
+          "name": "Ma Thida (မသီတာ)",
+          "role": "cashier",
+          "pin": "1111"
+        }
+      ],
+      "shop": "ရွှေလက်ရာ စားသောက်ဆိုင် · Shwe Let Yar Kitchen",
+      "records": 251,
+      "bytes": 185688,
+      "sha256": "a7a42d6b0efdf57e9183f2c2b854b7821231f87ebbd3a844c1a78ce72b0df580",
+      "dataVersion": 6,
+      "appVersion": "0.0.0"
+    },
+    {
+      "id": "pharmacy",
+      "file": "pharmacy.apexbak",
+      "name": {
+        "en": "Pharmacy",
+        "my": "ဆေးဆိုင်"
+      },
+      "description": "Medicines with lots and expiry dates, pharmacist checks. Staff: Daw Khin (ဒေါ်ခင်) owner PIN 3333, Ko Zaw (ကိုဇော်) manager PIN 2222, Ma Thida (မသီတာ) cashier PIN 1111.",
+      "staff": [
+        {
+          "name": "Daw Khin (ဒေါ်ခင်)",
+          "role": "owner",
+          "pin": "3333"
+        },
+        {
+          "name": "Ko Zaw (ကိုဇော်)",
+          "role": "manager",
+          "pin": "2222"
+        },
+        {
+          "name": "Ma Thida (မသီတာ)",
+          "role": "cashier",
+          "pin": "1111"
+        }
+      ],
+      "shop": "ကျန်းမာရေး ဆေးဆိုင် · Kyan Mar Yay Pharmacy",
+      "records": 205,
+      "bytes": 116356,
+      "sha256": "6029a90615dd09418276d44c428fd58866b976c593abe8653eb71ca7890e0c8a",
+      "dataVersion": 6,
+      "appVersion": "0.0.0"
+    },
+    {
+      "id": "electronics",
+      "file": "electronics.apexbak",
+      "name": {
+        "en": "Electronics shop",
+        "my": "လျှပ်စစ်ပစ္စည်းဆိုင်"
+      },
+      "description": "Phones and accessories with serial numbers and warranties. Staff: Daw Khin (ဒေါ်ခင်) owner PIN 3333, Ko Zaw (ကိုဇော်) manager PIN 2222, Ma Thida (မသီတာ) cashier PIN 1111.",
+      "staff": [
+        {
+          "name": "Daw Khin (ဒေါ်ခင်)",
+          "role": "owner",
+          "pin": "3333"
+        },
+        {
+          "name": "Ko Zaw (ကိုဇော်)",
+          "role": "manager",
+          "pin": "2222"
+        },
+        {
+          "name": "Ma Thida (မသီတာ)",
+          "role": "cashier",
+          "pin": "1111"
+        }
+      ],
+      "shop": "ညီညီ လျှပ်စစ်ပစ္စည်း · Nyi Nyi Electronics",
+      "records": 166,
+      "bytes": 97028,
+      "sha256": "ed8531a7cb4526323ff23f0a34b72a9da1b1539267ec9d66a5d7e20c43d9a20a",
+      "dataVersion": 6,
+      "appVersion": "0.0.0"
+    }
+  ]
+}
